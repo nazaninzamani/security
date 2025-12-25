@@ -1,0 +1,14 @@
+.footer {
+    display: flex;
+    align-items: center; /* برای تراز عمودی */
+}
+
+.text {
+    margin-left: 10px; /* فاصله بین لوگو و متن */
+    flex-grow: 1; /* فضای باقی‌مانده را پر می‌کند */
+}
+
+.logo {
+    width: 100px;
+    height: 100px;
+}
